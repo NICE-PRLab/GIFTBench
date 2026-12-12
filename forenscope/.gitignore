@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Keep large experiment artifacts outside the source tree.
+checkpoints/
+runs/
+outputs/
+logs/
+cache/
+*.pt
+*.pth
+*.ckpt
+*.safetensors

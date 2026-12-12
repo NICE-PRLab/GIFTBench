@@ -1,0 +1,20 @@
+defaults: forenscope_static.yaml
+
+backbone:
+  checkpoint: null
+  freeze: false
+  lora_rank: 4
+  lora_alpha: 8.0
+  lora_dropout: 0.05
+  lora_blocks: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+
+data:
+  train_manifest: /path/to/classification_train.jsonl
+  val_manifest: /path/to/classification_val.jsonl
+
+train:
+  epochs: 20
+  cls_head_lr: 0.0003
+  lora_lr: 0.00001
+  patience: 5
+  output_dir: ./runs/cls_adaptation
