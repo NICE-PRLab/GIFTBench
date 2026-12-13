@@ -9,8 +9,7 @@ released with GIFTBench.
 - **Paper:** [GIFTBench: From Multi-Axis Generalization Diagnosis to Model Design for Image Forgery Localization](https://arxiv.org/abs/2610.01778)
 - **Dataset:** [Hugging Face — BaokeDou/GIFTBench](https://huggingface.co/datasets/BaokeDou/GIFTBench)
 - **Code:** this repository
-
-<!-- TODO: add the final project-page URL here once it is deployed. -->
+- **Project page:** [https://nice-prlab.github.io/GIFTBench/](https://nice-prlab.github.io/GIFTBench/)
 
 ## Layout
 
