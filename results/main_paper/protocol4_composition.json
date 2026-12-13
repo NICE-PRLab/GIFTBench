@@ -1,0 +1,168 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "source": "paper/giftbench_arxiv.tex:tab:composition-results",
+  "note": "Formal Protocol IV Single-to-Fusion/Multi-Source table from tab:composition-results.",
+  "record_count": 20,
+  "records": [
+    {
+      "model": "PSCC-Net",
+      "composition": "fusion",
+      "metric": "f1",
+      "single": 0.611,
+      "composed": 0.538,
+      "delta_decrease": 0.073
+    },
+    {
+      "model": "PSCC-Net",
+      "composition": "fusion",
+      "metric": "iou",
+      "single": 0.511,
+      "composed": 0.442,
+      "delta_decrease": 0.069
+    },
+    {
+      "model": "PSCC-Net",
+      "composition": "multi_source",
+      "metric": "f1",
+      "single": 0.577,
+      "composed": 0.486,
+      "delta_decrease": 0.091
+    },
+    {
+      "model": "PSCC-Net",
+      "composition": "multi_source",
+      "metric": "iou",
+      "single": 0.48,
+      "composed": 0.394,
+      "delta_decrease": 0.086
+    },
+    {
+      "model": "TruFor",
+      "composition": "fusion",
+      "metric": "f1",
+      "single": 0.884,
+      "composed": 0.814,
+      "delta_decrease": 0.07
+    },
+    {
+      "model": "TruFor",
+      "composition": "fusion",
+      "metric": "iou",
+      "single": 0.835,
+      "composed": 0.729,
+      "delta_decrease": 0.106
+    },
+    {
+      "model": "TruFor",
+      "composition": "multi_source",
+      "metric": "f1",
+      "single": 0.817,
+      "composed": 0.67,
+      "delta_decrease": 0.147
+    },
+    {
+      "model": "TruFor",
+      "composition": "multi_source",
+      "metric": "iou",
+      "single": 0.755,
+      "composed": 0.609,
+      "delta_decrease": 0.146
+    },
+    {
+      "model": "IML-ViT",
+      "composition": "fusion",
+      "metric": "f1",
+      "single": 0.673,
+      "composed": 0.657,
+      "delta_decrease": 0.016
+    },
+    {
+      "model": "IML-ViT",
+      "composition": "fusion",
+      "metric": "iou",
+      "single": 0.649,
+      "composed": 0.613,
+      "delta_decrease": 0.036
+    },
+    {
+      "model": "IML-ViT",
+      "composition": "multi_source",
+      "metric": "f1",
+      "single": 0.684,
+      "composed": 0.606,
+      "delta_decrease": 0.078
+    },
+    {
+      "model": "IML-ViT",
+      "composition": "multi_source",
+      "metric": "iou",
+      "single": 0.634,
+      "composed": 0.558,
+      "delta_decrease": 0.076
+    },
+    {
+      "model": "Mesorch",
+      "composition": "fusion",
+      "metric": "f1",
+      "single": 0.794,
+      "composed": 0.733,
+      "delta_decrease": 0.061
+    },
+    {
+      "model": "Mesorch",
+      "composition": "fusion",
+      "metric": "iou",
+      "single": 0.719,
+      "composed": 0.631,
+      "delta_decrease": 0.088
+    },
+    {
+      "model": "Mesorch",
+      "composition": "multi_source",
+      "metric": "f1",
+      "single": 0.74,
+      "composed": 0.707,
+      "delta_decrease": 0.033
+    },
+    {
+      "model": "Mesorch",
+      "composition": "multi_source",
+      "metric": "iou",
+      "single": 0.657,
+      "composed": 0.613,
+      "delta_decrease": 0.044
+    },
+    {
+      "model": "SparseViT",
+      "composition": "fusion",
+      "metric": "f1",
+      "single": 0.908,
+      "composed": 0.793,
+      "delta_decrease": 0.115
+    },
+    {
+      "model": "SparseViT",
+      "composition": "fusion",
+      "metric": "iou",
+      "single": 0.862,
+      "composed": 0.713,
+      "delta_decrease": 0.149
+    },
+    {
+      "model": "SparseViT",
+      "composition": "multi_source",
+      "metric": "f1",
+      "single": 0.845,
+      "composed": 0.722,
+      "delta_decrease": 0.123
+    },
+    {
+      "model": "SparseViT",
+      "composition": "multi_source",
+      "metric": "iou",
+      "single": 0.781,
+      "composed": 0.653,
+      "delta_decrease": 0.128
+    }
+  ]
+}

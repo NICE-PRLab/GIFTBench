@@ -1,0 +1,648 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "source": "supplied_results/p1/intra_domain_table_p1.tex",
+  "note": "Protocol I table exported from the supplied LaTeX source; CPMV includes Attribute.",
+  "record_count": 80,
+  "records": [
+    {
+      "train_group": "Splicing",
+      "test_group": "Splicing",
+      "model": "PSCC-Net",
+      "f1": 0.5143,
+      "auc": 0.9022,
+      "iou": 0.4149
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "CPMV",
+      "model": "PSCC-Net",
+      "f1": 0.2333,
+      "auc": 0.8254,
+      "iou": 0.159
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "Removal",
+      "model": "PSCC-Net",
+      "f1": 0.1723,
+      "auc": 0.7189,
+      "iou": 0.1184
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "AI-Edit",
+      "model": "PSCC-Net",
+      "f1": 0.2258,
+      "auc": 0.6948,
+      "iou": 0.1686
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "Splicing",
+      "model": "TruFor",
+      "f1": 0.9024,
+      "auc": 0.9951,
+      "iou": 0.8524
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "CPMV",
+      "model": "TruFor",
+      "f1": 0.5732,
+      "auc": 0.944,
+      "iou": 0.4961
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "Removal",
+      "model": "TruFor",
+      "f1": 0.4178,
+      "auc": 0.8537,
+      "iou": 0.3565
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "AI-Edit",
+      "model": "TruFor",
+      "f1": 0.487,
+      "auc": 0.8925,
+      "iou": 0.4183
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "Splicing",
+      "model": "IML-ViT",
+      "f1": 0.8753,
+      "auc": 0.9262,
+      "iou": 0.8443
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "CPMV",
+      "model": "IML-ViT",
+      "f1": 0.5931,
+      "auc": 0.8454,
+      "iou": 0.5275
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "Removal",
+      "model": "IML-ViT",
+      "f1": 0.3456,
+      "auc": 0.7506,
+      "iou": 0.2959
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "AI-Edit",
+      "model": "IML-ViT",
+      "f1": 0.35,
+      "auc": 0.7655,
+      "iou": 0.2962
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "Splicing",
+      "model": "Mesorch",
+      "f1": 0.9155,
+      "auc": 0.9935,
+      "iou": 0.8733
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "CPMV",
+      "model": "Mesorch",
+      "f1": 0.538,
+      "auc": 0.9293,
+      "iou": 0.4795
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "Removal",
+      "model": "Mesorch",
+      "f1": 0.313,
+      "auc": 0.8054,
+      "iou": 0.2683
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "AI-Edit",
+      "model": "Mesorch",
+      "f1": 0.2269,
+      "auc": 0.7679,
+      "iou": 0.1896
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "Splicing",
+      "model": "SparseViT",
+      "f1": 0.9187,
+      "auc": 0.9972,
+      "iou": 0.8703
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "CPMV",
+      "model": "SparseViT",
+      "f1": 0.673,
+      "auc": 0.9717,
+      "iou": 0.5996
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "Removal",
+      "model": "SparseViT",
+      "f1": 0.4392,
+      "auc": 0.8663,
+      "iou": 0.3791
+    },
+    {
+      "train_group": "Splicing",
+      "test_group": "AI-Edit",
+      "model": "SparseViT",
+      "f1": 0.5964,
+      "auc": 0.9247,
+      "iou": 0.5308
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "Splicing",
+      "model": "PSCC-Net",
+      "f1": 0.4657,
+      "auc": 0.871,
+      "iou": 0.3602
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "CPMV",
+      "model": "PSCC-Net",
+      "f1": 0.5583,
+      "auc": 0.9625,
+      "iou": 0.4465
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "Removal",
+      "model": "PSCC-Net",
+      "f1": 0.2604,
+      "auc": 0.7732,
+      "iou": 0.1897
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "AI-Edit",
+      "model": "PSCC-Net",
+      "f1": 0.2153,
+      "auc": 0.7246,
+      "iou": 0.1513
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "Splicing",
+      "model": "TruFor",
+      "f1": 0.5869,
+      "auc": 0.9394,
+      "iou": 0.5089
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "CPMV",
+      "model": "TruFor",
+      "f1": 0.8625,
+      "auc": 0.9942,
+      "iou": 0.7981
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "Removal",
+      "model": "TruFor",
+      "f1": 0.3385,
+      "auc": 0.7922,
+      "iou": 0.2958
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "AI-Edit",
+      "model": "TruFor",
+      "f1": 0.2261,
+      "auc": 0.8021,
+      "iou": 0.1791
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "Splicing",
+      "model": "IML-ViT",
+      "f1": 0.4324,
+      "auc": 0.8239,
+      "iou": 0.3592
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "CPMV",
+      "model": "IML-ViT",
+      "f1": 0.7067,
+      "auc": 0.8655,
+      "iou": 0.651
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "Removal",
+      "model": "IML-ViT",
+      "f1": 0.2306,
+      "auc": 0.6724,
+      "iou": 0.1915
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "AI-Edit",
+      "model": "IML-ViT",
+      "f1": 0.1401,
+      "auc": 0.6754,
+      "iou": 0.1052
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "Splicing",
+      "model": "Mesorch",
+      "f1": 0.5011,
+      "auc": 0.8994,
+      "iou": 0.4331
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "CPMV",
+      "model": "Mesorch",
+      "f1": 0.8406,
+      "auc": 0.9865,
+      "iou": 0.7788
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "Removal",
+      "model": "Mesorch",
+      "f1": 0.2919,
+      "auc": 0.7581,
+      "iou": 0.253
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "AI-Edit",
+      "model": "Mesorch",
+      "f1": 0.1201,
+      "auc": 0.7105,
+      "iou": 0.0939
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "Splicing",
+      "model": "SparseViT",
+      "f1": 0.7224,
+      "auc": 0.968,
+      "iou": 0.6495
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "CPMV",
+      "model": "SparseViT",
+      "f1": 0.8641,
+      "auc": 0.9958,
+      "iou": 0.7965
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "Removal",
+      "model": "SparseViT",
+      "f1": 0.3738,
+      "auc": 0.8209,
+      "iou": 0.3247
+    },
+    {
+      "train_group": "Copy-Move",
+      "test_group": "AI-Edit",
+      "model": "SparseViT",
+      "f1": 0.3373,
+      "auc": 0.8509,
+      "iou": 0.2799
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "Splicing",
+      "model": "PSCC-Net",
+      "f1": 0.35,
+      "auc": 0.8066,
+      "iou": 0.2596
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "CPMV",
+      "model": "PSCC-Net",
+      "f1": 0.3043,
+      "auc": 0.8609,
+      "iou": 0.219
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "Removal",
+      "model": "PSCC-Net",
+      "f1": 0.578,
+      "auc": 0.9406,
+      "iou": 0.4821
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "AI-Edit",
+      "model": "PSCC-Net",
+      "f1": 0.3153,
+      "auc": 0.8048,
+      "iou": 0.2356
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "Splicing",
+      "model": "TruFor",
+      "f1": 0.4533,
+      "auc": 0.8849,
+      "iou": 0.3831
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "CPMV",
+      "model": "TruFor",
+      "f1": 0.5258,
+      "auc": 0.9374,
+      "iou": 0.4506
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "Removal",
+      "model": "TruFor",
+      "f1": 0.7586,
+      "auc": 0.9813,
+      "iou": 0.6896
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "AI-Edit",
+      "model": "TruFor",
+      "f1": 0.4063,
+      "auc": 0.8943,
+      "iou": 0.3314
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "Splicing",
+      "model": "IML-ViT",
+      "f1": 0.4971,
+      "auc": 0.8313,
+      "iou": 0.4249
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "CPMV",
+      "model": "IML-ViT",
+      "f1": 0.557,
+      "auc": 0.8415,
+      "iou": 0.4807
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "Removal",
+      "model": "IML-ViT",
+      "f1": 0.612,
+      "auc": 0.8567,
+      "iou": 0.5562
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "AI-Edit",
+      "model": "IML-ViT",
+      "f1": 0.2543,
+      "auc": 0.7849,
+      "iou": 0.2035
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "Splicing",
+      "model": "Mesorch",
+      "f1": 0.2009,
+      "auc": 0.7758,
+      "iou": 0.1579
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "CPMV",
+      "model": "Mesorch",
+      "f1": 0.3303,
+      "auc": 0.8528,
+      "iou": 0.2829
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "Removal",
+      "model": "Mesorch",
+      "f1": 0.6412,
+      "auc": 0.928,
+      "iou": 0.5872
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "AI-Edit",
+      "model": "Mesorch",
+      "f1": 0.1054,
+      "auc": 0.7164,
+      "iou": 0.0763
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "Splicing",
+      "model": "SparseViT",
+      "f1": 0.5367,
+      "auc": 0.9226,
+      "iou": 0.4624
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "CPMV",
+      "model": "SparseViT",
+      "f1": 0.5644,
+      "auc": 0.9547,
+      "iou": 0.4814
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "Removal",
+      "model": "SparseViT",
+      "f1": 0.7829,
+      "auc": 0.9863,
+      "iou": 0.7118
+    },
+    {
+      "train_group": "Removal",
+      "test_group": "AI-Edit",
+      "model": "SparseViT",
+      "f1": 0.5359,
+      "auc": 0.9316,
+      "iou": 0.4514
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "Splicing",
+      "model": "PSCC-Net",
+      "f1": 0.613,
+      "auc": 0.8901,
+      "iou": 0.519
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "CPMV",
+      "model": "PSCC-Net",
+      "f1": 0.4392,
+      "auc": 0.8609,
+      "iou": 0.3473
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "Removal",
+      "model": "PSCC-Net",
+      "f1": 0.3485,
+      "auc": 0.8039,
+      "iou": 0.27
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "AI-Edit",
+      "model": "PSCC-Net",
+      "f1": 0.793,
+      "auc": 0.979,
+      "iou": 0.7071
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "Splicing",
+      "model": "TruFor",
+      "f1": 0.5203,
+      "auc": 0.8807,
+      "iou": 0.4579
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "CPMV",
+      "model": "TruFor",
+      "f1": 0.3862,
+      "auc": 0.895,
+      "iou": 0.3223
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "Removal",
+      "model": "TruFor",
+      "f1": 0.338,
+      "auc": 0.8354,
+      "iou": 0.2825
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "AI-Edit",
+      "model": "TruFor",
+      "f1": 0.8507,
+      "auc": 0.9914,
+      "iou": 0.7827
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "Splicing",
+      "model": "IML-ViT",
+      "f1": 0.3041,
+      "auc": 0.7309,
+      "iou": 0.2583
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "CPMV",
+      "model": "IML-ViT",
+      "f1": 0.2025,
+      "auc": 0.725,
+      "iou": 0.1629
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "Removal",
+      "model": "IML-ViT",
+      "f1": 0.1305,
+      "auc": 0.6649,
+      "iou": 0.1011
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "AI-Edit",
+      "model": "IML-ViT",
+      "f1": 0.7344,
+      "auc": 0.9147,
+      "iou": 0.6683
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "Splicing",
+      "model": "Mesorch",
+      "f1": 0.4075,
+      "auc": 0.8402,
+      "iou": 0.353
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "CPMV",
+      "model": "Mesorch",
+      "f1": 0.3493,
+      "auc": 0.8802,
+      "iou": 0.2956
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "Removal",
+      "model": "Mesorch",
+      "f1": 0.2485,
+      "auc": 0.7988,
+      "iou": 0.1995
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "AI-Edit",
+      "model": "Mesorch",
+      "f1": 0.8737,
+      "auc": 0.9928,
+      "iou": 0.8116
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "Splicing",
+      "model": "SparseViT",
+      "f1": 0.4912,
+      "auc": 0.8532,
+      "iou": 0.4235
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "CPMV",
+      "model": "SparseViT",
+      "f1": 0.2483,
+      "auc": 0.8272,
+      "iou": 0.1984
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "Removal",
+      "model": "SparseViT",
+      "f1": 0.1978,
+      "auc": 0.7634,
+      "iou": 0.1535
+    },
+    {
+      "train_group": "AI-Edit",
+      "test_group": "AI-Edit",
+      "model": "SparseViT",
+      "f1": 0.7434,
+      "auc": 0.971,
+      "iou": 0.6666
+    }
+  ]
+}

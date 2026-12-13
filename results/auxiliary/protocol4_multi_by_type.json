@@ -1,0 +1,56 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "source": "supplied_results/p4/analysis/paired_comparison/summary_report.txt",
+  "note": "Detailed Multi-Source paired analysis grouped by by_type.",
+  "record_count": 4,
+  "records": [
+    {
+      "grouping": "by_type",
+      "group": "cpmv",
+      "n": 671,
+      "single_f1": 0.8582,
+      "multi_f1": 0.7065,
+      "delta_f1": -0.1517,
+      "delta_iou": -0.1606,
+      "delta_conf": -0.1345,
+      "fp_at_ignore": 0.7507,
+      "fp_out_percent": -15.1175
+    },
+    {
+      "grouping": "by_type",
+      "group": "remove",
+      "n": 643,
+      "single_f1": 0.763,
+      "multi_f1": 0.6098,
+      "delta_f1": -0.1532,
+      "delta_iou": -0.1548,
+      "delta_conf": -0.1338,
+      "fp_at_ignore": 0.7895,
+      "fp_out_percent": -14.2951
+    },
+    {
+      "grouping": "by_type",
+      "group": "splicing",
+      "n": 500,
+      "single_f1": 0.9151,
+      "multi_f1": 0.8486,
+      "delta_f1": -0.0666,
+      "delta_iou": -0.0733,
+      "delta_conf": -0.0526,
+      "fp_at_ignore": 0.6897,
+      "fp_out_percent": -6.6176
+    },
+    {
+      "grouping": "by_type",
+      "group": "ai_edit",
+      "n": 360,
+      "single_f1": 0.8704,
+      "multi_f1": 0.7726,
+      "delta_f1": -0.0978,
+      "delta_iou": -0.0968,
+      "delta_conf": -0.11,
+      "fp_at_ignore": 0.7285,
+      "fp_out_percent": -10.7566
+    }
+  ]
+}

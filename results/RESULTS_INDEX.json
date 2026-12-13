@@ -1,0 +1,47 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "benchmark": "GIFTBench",
+  "metric_policy": {
+    "f1": "per_image_average",
+    "iou": "per_image_average",
+    "auc": "per_image_average",
+    "threshold": 0.5,
+    "seed_policy": "single_fixed_seed_for_retrained_results"
+  },
+  "normalization": {
+    "legacy_name": "UniForBench",
+    "canonical_name": "GIFTBench",
+    "model_name": {
+      "Sparse-ViT": "SparseViT",
+      "CatNet": "CAT-Net"
+    }
+  },
+  "main_paper": [
+    "cross_dataset_f1.csv",
+    "external_generalization_f1.csv",
+    "protocol1_cross_source.csv",
+    "protocol2_cross_semantic.csv",
+    "protocol3_cross_operation.csv",
+    "protocol4_composition.csv",
+    "robustness_blur_f1.csv",
+    "robustness_jpeg_f1.csv"
+  ],
+  "auxiliary": [
+    "cross_dataset_semantic_operation.csv",
+    "protocol4_fusion_by_type.csv",
+    "protocol4_multi_by_combo.csv",
+    "protocol4_multi_by_extra_count.csv",
+    "protocol4_multi_by_k.csv",
+    "protocol4_multi_by_type.csv",
+    "protocol4_operation_vs_single.csv"
+  ],
+  "sources": {
+    "protocol1": "supplied_results/p1/intra_domain_table_p1.tex",
+    "protocol2": "supplied_results/p2/intra_domain_table_p2.tex",
+    "protocol3": "supplied_results/p3/intra_domain_table_p3.tex",
+    "protocol4": "paper/giftbench_arxiv.tex:tab:composition-results",
+    "external_generalization": "paper/giftbench_arxiv.tex:tab:cross-dataset",
+    "robustness": "paper/supplementary.tex",
+    "cross_dataset": "supplied_results/cross_domain"
+  }
+}

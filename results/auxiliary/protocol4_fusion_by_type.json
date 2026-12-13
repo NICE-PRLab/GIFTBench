@@ -1,0 +1,53 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "source": "supplied_results/p4/analysis/fusion_analysis/summary.json",
+  "note": "Detailed Fusion analysis by manipulation type.",
+  "record_count": 4,
+  "records": [
+    {
+      "manipulation_type": "splicing",
+      "count": 264,
+      "orig_f1": 0.9509870352392847,
+      "inpt_f1": 0.8201641343281759,
+      "orig_iou": 0.9185241678955428,
+      "inpt_iou": 0.7316030916871651,
+      "delta_f1": -0.13082290091110874,
+      "delta_iou": -0.18692107620837772,
+      "delta_edge_f1_w5": -0.17600292197400422,
+      "delta_interior_f1_w5": -0.051060321153437886
+    },
+    {
+      "manipulation_type": "cpmv",
+      "count": 232,
+      "orig_f1": 0.8623344902218126,
+      "inpt_f1": 0.602419390153202,
+      "orig_iou": 0.8056336205095406,
+      "inpt_iou": 0.49615338084286437,
+      "delta_f1": -0.2599151000686106,
+      "delta_iou": -0.30948023966667626,
+      "delta_edge_f1_w5": -0.22938561464954924,
+      "delta_interior_f1_w5": -0.19686868381791883
+    },
+    {
+      "manipulation_type": "remove",
+      "count": 232,
+      "orig_f1": 0.9058916365792011,
+      "inpt_f1": 0.8095208469392925,
+      "orig_iou": 0.8553844722437447,
+      "inpt_iou": 0.703878448954944,
+      "delta_f1": -0.0963707896399087,
+      "delta_iou": -0.1515060232888008,
+      "delta_edge_f1_w5": -0.10171647286363716,
+      "delta_interior_f1_w5": -0.004541283601830746
+    },
+    {
+      "manipulation_type": "overall",
+      "orig_f1": 0.9083640641772065,
+      "inpt_f1": 0.7473811352583752,
+      "orig_iou": 0.8624266179164636,
+      "inpt_iou": 0.6477343416462955,
+      "delta_edge_f1_w5": -0.16934128530796203,
+      "delta_interior_f1_w5": -0.08270197421138668
+    }
+  ]
+}

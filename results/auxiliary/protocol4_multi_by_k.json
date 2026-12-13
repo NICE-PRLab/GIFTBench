@@ -1,0 +1,44 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "source": "supplied_results/p4/analysis/paired_comparison/summary_report.txt",
+  "note": "Detailed Multi-Source paired analysis grouped by by_k.",
+  "record_count": 3,
+  "records": [
+    {
+      "grouping": "by_k",
+      "group": "2",
+      "n": 1662,
+      "single_f1": 0.8482,
+      "multi_f1": 0.7364,
+      "delta_f1": -0.1119,
+      "delta_iou": -0.1155,
+      "delta_conf": -0.1053,
+      "fp_at_ignore": 0.7372,
+      "fp_out_percent": -12.8415
+    },
+    {
+      "grouping": "by_k",
+      "group": "3",
+      "n": 492,
+      "single_f1": 0.8366,
+      "multi_f1": 0.6809,
+      "delta_f1": -0.1556,
+      "delta_iou": -0.1652,
+      "delta_conf": -0.1254,
+      "fp_at_ignore": 0.7761,
+      "fp_out_percent": -9.7471
+    },
+    {
+      "grouping": "by_k",
+      "group": "4",
+      "n": 20,
+      "single_f1": 0.8003,
+      "multi_f1": 0.4847,
+      "delta_f1": -0.3156,
+      "delta_iou": -0.2798,
+      "delta_conf": -0.274,
+      "fp_at_ignore": 0.5681,
+      "fp_out_percent": -21.5994
+    }
+  ]
+}

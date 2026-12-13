@@ -1,0 +1,1436 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "source": "supplied_results/cross_domain/semantic_operation_table.tex",
+  "note": "Cross-dataset semantic/operation table; legacy UniForBench naming is normalized to GIFTBench.",
+  "record_count": 204,
+  "records": [
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1088
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.0648
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.092
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.0538
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.1547
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.0983
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.1106
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.0645
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1002
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.0603
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.1476
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "ObjectFormer",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.0923
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1788
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.1279
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1524
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.1014
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.2489
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.1843
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.2415
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.1758
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1311
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.0873
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.2317
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "CAT-Net",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.173
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.2778
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.2306
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.2499
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.1931
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.3612
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.299
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4083
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.3478
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1747
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.1336
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3476
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "IML-ViT",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.287
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1593
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.1094
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1338
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.0855
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.2061
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.1407
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.2227
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.1572
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1102
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.0692
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.1924
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "MVSS-Net",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.1318
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1267
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.0814
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1137
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.0712
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.214
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.1494
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.1654
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.1079
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.0897
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.0559
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.2092
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "PSCC-Net",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.1455
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.3113
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.2704
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.2843
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.2296
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.4014
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.3486
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4659
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.4146
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.2149
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.1737
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3733
+    },
+    {
+      "training_protocol": "MVSS",
+      "model": "TruFor",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.3208
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.2419
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.2044
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.2323
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.1831
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.3247
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.272
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.3515
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.3041
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1708
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.1333
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3063
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.2567
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.3086
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.2637
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.3162
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.2596
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.4008
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.3459
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4493
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.394
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.2076
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.1681
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3868
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.3319
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.3211
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.2787
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.3233
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.2672
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.3946
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.3479
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4799
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.4255
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.232
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.1921
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3718
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.3245
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1834
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.1315
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1729
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.1155
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.2179
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.1558
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.2476
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.181
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1305
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.0857
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.2143
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.1537
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1959
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.1398
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.183
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.1254
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.2125
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.1516
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.2564
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.1857
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1332
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.0888
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.2254
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.1622
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.3224
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.2745
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.3264
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.2647
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.3921
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.3396
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4597
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.3993
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.2198
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.1762
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.394
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.3391
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.3107
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.2735
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.3272
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.2755
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.383
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.3376
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4646
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.4173
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.2266
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.1905
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.365
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.3189
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.4128
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.365
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.4021
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.3411
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.4105
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.3653
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.5796
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.5276
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.2671
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.2229
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.4298
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.3786
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1764
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.1335
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1521
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.1092
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.1916
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.1483
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.211
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.1631
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1402
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.1015
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.2032
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SAFIRE",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.1564
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.0994
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.066
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1096
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.0685
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.0919
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.0594
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.1012
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.0669
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.0961
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.0597
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.1033
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.0689
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.2849
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "semantic_object",
+      "metric": "iou",
+      "value": 0.233
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.2062
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "semantic_component",
+      "metric": "iou",
+      "value": 0.1512
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.311
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "semantic_background",
+      "metric": "iou",
+      "value": 0.2608
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.3505
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "operation_add",
+      "metric": "iou",
+      "value": 0.294
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1779
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "operation_remove",
+      "metric": "iou",
+      "value": 0.1317
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3318
+    },
+    {
+      "training_protocol": "MMTD-Set",
+      "model": "FakeShield",
+      "target_view": "operation_replace",
+      "metric": "iou",
+      "value": 0.2781
+    }
+  ]
+}

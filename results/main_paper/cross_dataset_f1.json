@@ -1,0 +1,1772 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "source": "supplied_results/cross_domain/cross_dataset_table.tex",
+  "note": "Cross-dataset F1 table; legacy UniForBench naming is normalized to GIFTBench.",
+  "record_count": 252,
+  "records": [
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.5562
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.3922
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.2097
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.1326
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.2419
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.2323
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.3247
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.3515
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1708
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3063
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.1054
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.4302
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.6454
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.2663
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.2762
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "CAT-Net",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.2678
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.6218
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.5136
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.2358
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.1939
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.3086
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.3162
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.4008
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4493
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.2076
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3868
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.3216
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.5344
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.7825
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.3419
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.3479
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "IML-ViT",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.428
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.6197
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.4803
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.2671
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.2286
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.3211
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.3233
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.3946
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4799
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.232
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3718
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.2305
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.4832
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.7979
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.3463
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.3612
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "Mesorch",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.3569
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.402
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.2463
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.1339
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.152
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1834
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1729
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.2179
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.2476
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1305
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.2143
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.1764
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.3395
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.4671
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.1914
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.1975
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "MVSS-Net",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.258
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.3939
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.2539
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.1333
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.1556
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1959
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.183
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.2125
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.2564
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1332
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.2254
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.1226
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.332
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.4683
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.1971
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.205
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "PSCC-Net",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.2273
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.6398
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.4882
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.2488
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.232
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.3224
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.3264
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.3921
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4597
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.2198
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.394
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.1645
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.5062
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.8044
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.347
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.3578
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "SparseViT",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.3353
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.6073
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.4792
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.2651
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.2191
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.3107
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.3272
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.383
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4646
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.2266
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.365
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.2058
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.4794
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.7853
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.3403
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.3521
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "TruFor",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.3426
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.671
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.598
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.2809
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.3041
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.4128
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.4021
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.4105
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.5796
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.2671
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.4298
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.4544
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.5445
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.927
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.4084
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.4255
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "ForensicsSAM",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.4995
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.1636
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.1093
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.0839
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.093
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.0994
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1096
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.0919
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.1012
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.0961
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.1033
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.1879
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.1578
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.2249
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.1003
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.1002
+    },
+    {
+      "training_protocol": "CAT-Net",
+      "model": "DetectiveSAM",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.1728
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.1703
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.0774
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.07
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.1684
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1088
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.092
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.1547
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.1106
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1002
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.1476
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.2099
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.1739
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.243
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.1185
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.1195
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "ObjectFormer",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.1919
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.3756
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.2391
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.1275
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.1515
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1788
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1524
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.2489
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.2415
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1311
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.2317
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.1655
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.3187
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.4468
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.1934
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.2014
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "CAT-Net",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.2421
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.548
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.4483
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.1909
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.1804
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.2778
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.2499
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.3612
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4083
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1747
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3476
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.1962
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.4519
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.6838
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.2963
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.3102
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "IML-ViT",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.3241
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.344
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.2228
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.1049
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.1412
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1651
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1366
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.2228
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.2274
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.4064
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.1748
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.0758
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Half",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.0
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.3073
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.2194
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.1054
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.1421
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1593
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1338
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.2061
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.2227
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.1102
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.1924
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.1443
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.2857
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.3871
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.1664
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.1751
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "MVSS-Net",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.215
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.2947
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.1606
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.0737
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.1434
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.1267
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.1137
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.214
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.1654
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.0897
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.2092
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.1669
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.2327
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.3362
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.1515
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.1548
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "PSCC-Net",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.1998
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "source_splicing",
+      "metric": "f1",
+      "value": 0.5908
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "source_cpmv",
+      "metric": "f1",
+      "value": 0.4901
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "source_removal",
+      "metric": "f1",
+      "value": 0.2348
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "source_ai_edit",
+      "metric": "f1",
+      "value": 0.1993
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "semantic_object",
+      "metric": "f1",
+      "value": 0.3113
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "semantic_component",
+      "metric": "f1",
+      "value": 0.2843
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "semantic_background",
+      "metric": "f1",
+      "value": 0.4014
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "operation_add",
+      "metric": "f1",
+      "value": 0.4659
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "operation_remove",
+      "metric": "f1",
+      "value": 0.2149
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "operation_replace",
+      "metric": "f1",
+      "value": 0.3733
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "composition_fusion",
+      "metric": "f1",
+      "value": 0.1508
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "composition_multi_source",
+      "metric": "f1",
+      "value": 0.4499
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "aggregate_source",
+      "metric": "f1",
+      "value": 0.7575
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "aggregate_semantic",
+      "metric": "f1",
+      "value": 0.3323
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "aggregate_operation",
+      "metric": "f1",
+      "value": 0.3514
+    },
+    {
+      "training_protocol": "MVSS-Net",
+      "model": "TruFor",
+      "target_view": "aggregate_composition",
+      "metric": "f1",
+      "value": 0.3004
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "source": "supplied_results/p4/analysis/paired_comparison/summary_report.txt",
+  "note": "Detailed Multi-Source paired analysis grouped by by_combo.",
+  "record_count": 11,
+  "records": [
+    {
+      "grouping": "by_combo",
+      "group": "cpmv+remove",
+      "n": 536,
+      "single_f1": 0.8115,
+      "multi_f1": 0.688,
+      "delta_f1": -0.1235,
+      "delta_iou": -0.1221,
+      "delta_conf": -0.1162,
+      "fp_at_ignore": 0.6828,
+      "fp_out_percent": -9.447
+    },
+    {
+      "grouping": "by_combo",
+      "group": "remove+splicing",
+      "n": 298,
+      "single_f1": 0.8415,
+      "multi_f1": 0.7351,
+      "delta_f1": -0.1063,
+      "delta_iou": -0.112,
+      "delta_conf": -0.0941,
+      "fp_at_ignore": 0.7432,
+      "fp_out_percent": -10.5183
+    },
+    {
+      "grouping": "by_combo",
+      "group": "cpmv+splicing",
+      "n": 292,
+      "single_f1": 0.8853,
+      "multi_f1": 0.8051,
+      "delta_f1": -0.0801,
+      "delta_iou": -0.0922,
+      "delta_conf": -0.0726,
+      "fp_at_ignore": 0.8105,
+      "fp_out_percent": -12.4693
+    },
+    {
+      "grouping": "by_combo",
+      "group": "cpmv+remove+splicing",
+      "n": 231,
+      "single_f1": 0.8247,
+      "multi_f1": 0.6579,
+      "delta_f1": -0.1668,
+      "delta_iou": -0.1713,
+      "delta_conf": -0.1332,
+      "fp_at_ignore": 0.7486,
+      "fp_out_percent": -5.9851
+    },
+    {
+      "grouping": "by_combo",
+      "group": "ai_edit+cpmv",
+      "n": 204,
+      "single_f1": 0.8747,
+      "multi_f1": 0.7497,
+      "delta_f1": -0.125,
+      "delta_iou": -0.1272,
+      "delta_conf": -0.1296,
+      "fp_at_ignore": 0.7458,
+      "fp_out_percent": -17.3134
+    },
+    {
+      "grouping": "by_combo",
+      "group": "ai_edit+remove",
+      "n": 166,
+      "single_f1": 0.8395,
+      "multi_f1": 0.704,
+      "delta_f1": -0.1354,
+      "delta_iou": -0.134,
+      "delta_conf": -0.1345,
+      "fp_at_ignore": 0.6995,
+      "fp_out_percent": -18.8097
+    },
+    {
+      "grouping": "by_combo",
+      "group": "ai_edit+splicing",
+      "n": 166,
+      "single_f1": 0.8901,
+      "multi_f1": 0.7897,
+      "delta_f1": -0.1003,
+      "delta_iou": -0.1085,
+      "delta_conf": -0.0884,
+      "fp_at_ignore": 0.8004,
+      "fp_out_percent": -14.6688
+    },
+    {
+      "grouping": "by_combo",
+      "group": "ai_edit+cpmv+remove",
+      "n": 141,
+      "single_f1": 0.83,
+      "multi_f1": 0.664,
+      "delta_f1": -0.1659,
+      "delta_iou": -0.1763,
+      "delta_conf": -0.1179,
+      "fp_at_ignore": 0.7564,
+      "fp_out_percent": -11.1643
+    },
+    {
+      "grouping": "by_combo",
+      "group": "ai_edit+cpmv+splicing",
+      "n": 78,
+      "single_f1": 0.8515,
+      "multi_f1": 0.7214,
+      "delta_f1": -0.13,
+      "delta_iou": -0.1426,
+      "delta_conf": -0.1304,
+      "fp_at_ignore": 0.8414,
+      "fp_out_percent": -23.7841
+    },
+    {
+      "grouping": "by_combo",
+      "group": "ai_edit+remove+splicing",
+      "n": 42,
+      "single_f1": 0.896,
+      "multi_f1": 0.7893,
+      "delta_f1": -0.1068,
+      "delta_iou": -0.1359,
+      "delta_conf": -0.0985,
+      "fp_at_ignore": 0.8723,
+      "fp_out_percent": -22.7431
+    },
+    {
+      "grouping": "by_combo",
+      "group": "ai_edit+cpmv+remove+splicing",
+      "n": 20,
+      "single_f1": 0.8003,
+      "multi_f1": 0.4847,
+      "delta_f1": -0.3156,
+      "delta_iou": -0.2798,
+      "delta_conf": -0.274,
+      "fp_at_ignore": 0.5681,
+      "fp_out_percent": -21.5994
+    }
+  ]
+}

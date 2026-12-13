@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GIFTBench is a controlled benchmark for studying generalization in pixel-level image forgery localization.">
+  <title>GIFTBench — Generalization in Image Forgery Localization</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="GIFTBench home"><span class="brand-mark">G</span><span>GIFTBench</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#overview">Overview</a><a href="#dataset">Dataset</a><a href="#protocols">Protocols</a><a href="#results">Results</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-heading-row">
+      <div class="hero-copy">
+        <p class="eyebrow">Image forgery localization benchmark</p>
+        <h1>GIFTBench</h1>
+        <h2>A Unified Benchmark for Generalization in Image Forgery Localization</h2>
+        <p class="hero-lede">A controlled benchmark that disentangles manipulation source, semantic granularity, editing operation, and composition complexity—four factors that conventional cross-dataset evaluation often mixes together.</p>
+        <div class="hero-actions">
+          <a class="button button-quiet" href="https://huggingface.co/datasets/BaokeDou/GIFTBench" target="_blank" rel="noopener">Hugging Face Dataset <span>↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-summary" aria-label="GIFTBench at a glance">
+        <div class="summary-label">At a glance</div>
+        <div class="summary-count"><strong>115,013</strong><span>manipulated images with pixel-level masks</span></div>
+        <div class="summary-split"><div><strong>98,336</strong><span>Core</span></div><div><strong>16,677</strong><span>Composition</span></div></div>
+        <div class="summary-axes"><span>Source</span><span>Semantic</span><span>Operation</span><span>Composition</span></div>
+        <p>All variants derived from the same pristine image remain in the same train/test partition.</p>
+      </aside>
+      </div>
+      <div class="hero-side">
+        <div class="hero-visual" aria-label="Animated montage of GIFTBench images and pixel-level masks">
+          <div class="hero-visual-grid" aria-hidden="true"></div>
+          <div class="hero-marquee hero-marquee-top" data-hero-stream="splicing" aria-hidden="true">
+            <div class="hero-marquee-track">
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_01.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_01_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_01_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_02.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_02_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_02_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_03.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_03_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_03_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_04.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_04_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_04_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_05.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_05_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_05_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_06.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_06_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_06_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_07.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_07_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_07_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_08.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_08_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_08_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_09.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_09_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_09_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_10.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_10_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_10_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_11.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_11_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_11_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_12.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_12_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_12_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_13.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_13_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_13_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_14.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_14_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_14_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_15.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_15_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_15_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_16.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_16_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_16_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_17.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_17_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_17_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_18.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_18_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_18_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_19.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_19_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_19_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_splicing_20.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_splicing_20_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_splicing_20_outline.png" alt=""></div><div class="hero-sample-meta"><span>Splicing</span><b>MASK</b></div></article>
+            </div>
+          </div>
+          <div class="hero-marquee hero-marquee-mid-a" data-hero-stream="cpmv" aria-hidden="true">
+            <div class="hero-marquee-track">
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_01.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_01_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_01_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_02.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_02_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_02_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_03.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_03_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_03_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_04.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_04_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_04_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_05.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_05_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_05_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_06.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_06_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_06_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_07.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_07_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_07_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_08.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_08_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_08_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_09.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_09_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_09_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_10.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_10_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_10_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_11.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_11_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_11_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_12.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_12_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_12_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_13.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_13_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_13_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_14.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_14_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_14_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_15.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_15_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_15_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_16.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_16_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_16_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_17.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_17_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_17_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_18.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_18_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_18_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_19.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_19_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_19_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_cpmv_20.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_cpmv_20_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_cpmv_20_outline.png" alt=""></div><div class="hero-sample-meta"><span>Copy–Move</span><b>MASK</b></div></article>
+            </div>
+          </div>
+          <div class="hero-marquee hero-marquee-mid-b" data-hero-stream="removal" aria-hidden="true">
+            <div class="hero-marquee-track">
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_01.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_01_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_01_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_02.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_02_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_02_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_03.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_03_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_03_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_04.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_04_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_04_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_05.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_05_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_05_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_06.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_06_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_06_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_07.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_07_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_07_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_08.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_08_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_08_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_09.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_09_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_09_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_10.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_10_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_10_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_11.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_11_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_11_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_12.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_12_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_12_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_13.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_13_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_13_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_14.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_14_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_14_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_15.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_15_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_15_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_16.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_16_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_16_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_17.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_17_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_17_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_18.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_18_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_18_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_19.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_19_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_19_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_removal_20.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_removal_20_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_removal_20_outline.png" alt=""></div><div class="hero-sample-meta"><span>Removal</span><b>MASK</b></div></article>
+            </div>
+          </div>
+          <div class="hero-marquee hero-marquee-bottom" data-hero-stream="ai_edit" aria-hidden="true">
+            <div class="hero-marquee-track">
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_01.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_01_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_01_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_02.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_02_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_02_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_03.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_03_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_03_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_04.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_04_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_04_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_05.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_05_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_05_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_06.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_06_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_06_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_07.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_07_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_07_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_08.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_08_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_08_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_09.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_09_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_09_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_10.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_10_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_10_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_11.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_11_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_11_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_12.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_12_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_12_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_13.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_13_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_13_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_14.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_14_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_14_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_15.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_15_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_15_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_16.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_16_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_16_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_17.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_17_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_17_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_18.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_18_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_18_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_19.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_19_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_19_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+              <article class="hero-sample"><div class="hero-sample-media"><img src="assets/hero_ai_edit_20.jpg" alt=""><img class="hero-sample-mask" src="assets/hero_ai_edit_20_tint.png" alt=""><img class="hero-sample-contour" src="assets/hero_ai_edit_20_outline.png" alt=""></div><div class="hero-sample-meta"><span>AI-Edit</span><b>MASK</b></div></article>
+            </div>
+          </div>
+          <div class="hero-scanline" aria-hidden="true"></div>
+          <div class="hero-visual-hud" aria-hidden="true"><span>LIVE FORENSIC STREAM</span><strong>IMAGE → MASK → EVIDENCE</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip section-shell" aria-label="Dataset statistics">
+      <div class="stat"><strong>103,319</strong><span>training samples</span></div>
+      <div class="stat"><strong>11,694</strong><span>test samples</span></div>
+      <div class="stat"><strong>4 + 2</strong><span>core sources + composition families</span></div>
+      <div class="stat"><strong>4</strong><span>diagnostic protocols</span></div>
+    </section>
+
+    <section class="section-shell overview-section" id="overview">
+      <div class="section-kicker">01 / Overview</div>
+      <div class="two-column-heading">
+        <h2>More than a single<br><em>benchmark score.</em></h2>
+        <div class="lead-copy">
+          <p>High in-domain performance does not show whether a localizer has learned transferable forensic evidence or shortcuts tied to one editing pipeline. Cross-dataset tests reveal a gap, but usually cannot identify its cause.</p>
+          <p>GIFTBench keeps the localization task and source-image universe controlled, then reorganizes the same data into four diagnostic views. Each protocol asks a separate generalization question.</p>
+        </div>
+      </div>
+      <div class="contribution-grid">
+        <article><span>01</span><h3>Controlled diversity</h3><p>Classical, AI-based, and composed manipulations are organized in one queryable taxonomy.</p></article>
+        <article><span>02</span><h3>Leakage-aware splits</h3><p>Train/test assignment is performed at the pristine-image level, not the generated-sample level.</p></article>
+        <article><span>03</span><h3>Diagnostic evaluation</h3><p>Transfer matrices separate source, semantic, operation, and composition shifts.</p></article>
+      </div>
+    </section>
+
+    <section class="section-shell dataset-section" id="dataset">
+      <div class="section-kicker">02 / Dataset</div>
+      <div class="two-column-heading">
+        <h2>One data universe.<br><em>Two partitions.</em></h2>
+        <p class="lead-copy">GIFTBench-Core contains single-operation samples used by the reported training protocols. GIFTBench-Composition adds boundary-refined Fusion and Multi-Source samples as a controlled challenge set.</p>
+      </div>
+      <div class="dataset-table-wrap">
+        <table class="dataset-table">
+          <thead><tr><th>Release partition</th><th>Train</th><th>Test</th><th>Total</th></tr></thead>
+          <tbody>
+            <tr class="group-row"><th colspan="4">GIFTBench-Core · single operation</th></tr>
+            <tr><td>Splicing</td><td>20,673</td><td>2,327</td><td>23,000</td></tr>
+            <tr><td>Copy–Move</td><td>20,887</td><td>2,386</td><td>23,273</td></tr>
+            <tr><td>Removal</td><td>21,074</td><td>2,380</td><td>23,454</td></tr>
+            <tr><td>AI-Edit</td><td>25,758</td><td>2,851</td><td>28,609</td></tr>
+            <tr class="subtotal"><td>Core subtotal</td><td>88,392</td><td>9,944</td><td>98,336</td></tr>
+            <tr class="group-row"><th colspan="4">GIFTBench-Composition · challenge set</th></tr>
+            <tr><td>Fusion</td><td>5,925</td><td>750</td><td>6,675</td></tr>
+            <tr><td>Multi-Source</td><td>9,002</td><td>1,000</td><td>10,002</td></tr>
+            <tr class="total"><td>Full release</td><td>103,319</td><td>11,694</td><td>115,013</td></tr>
+          </tbody>
+        </table>
+        <aside class="dataset-notes">
+          <div><span>Images &amp; masks</span><p>The complete manipulated images and binary pixel masks are distributed.</p></div>
+          <div><span>Pristine images</span><p>ADE20K originals are not redistributed and must be obtained independently.</p></div>
+          <div><span>Metadata</span><p>The manifest connects every sample to its source ID, protocol labels, split, and available provenance.</p></div>
+        </aside>
+      </div>
+      <figure class="figure-frame overview-figure">
+        <img src="assets/figure1.png" alt="Overview of the GIFTBench manipulation families and benchmark construction">
+        <figcaption><span>Figure 1</span> GIFTBench unifies classical, AI-based, and composed manipulations under four diagnostic axes.</figcaption>
+      </figure>
+      <figure class="figure-frame overview-figure construction-figure">
+        <img src="assets/figure2.png" alt="VLM-guided manipulation instruction construction, dataset generation, and quality assurance">
+        <figcaption><span>Figure 2</span> VLM-guided instruction planning, manipulation execution, and hierarchical quality assurance used to construct GIFTBench.</figcaption>
+      </figure>
+      <div class="sample-case">
+        <div class="sample-copy">
+          <div class="section-kicker">Release example</div>
+          <h3>One fake image.<br><em>One final mask.</em></h3>
+          <p>This released sample is shown exactly as a user receives it: a manipulated image paired with its final binary localization mask. The corresponding pristine ADE20K image is not included in the release.</p>
+          <dl><div><dt>sample_id</dt><dd>giftbench_026674</dd></div><div><dt>view</dt><dd>AI-Edit · Object · Replace</dd></div><div><dt>split</dt><dd>test</dd></div></dl>
+        </div>
+        <div class="sample-pair">
+          <figure class="figure-frame"><img src="assets/example_fake_giftbench_000001.jpg" alt="Released GIFTBench fake image example showing replaced chairs in a dining room"><figcaption><span>Fake image</span> `images/ai_edit/giftbench_026674.jpg`</figcaption></figure>
+          <figure class="figure-frame dark-frame"><img src="assets/example_mask_giftbench_000001.png" alt="Binary manipulation mask covering the replaced chairs"><figcaption><span>Mask</span> `masks/ai_edit/giftbench_026674.png`</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell protocol-section" id="protocols">
+      <div class="section-kicker">03 / Protocols</div>
+      <div class="two-column-heading">
+        <h2>Four controlled<br><em>questions.</em></h2>
+        <p class="lead-copy">Each protocol isolates one generalization factor; composition is evaluated separately in Protocol IV.</p>
+      </div>
+      <div class="protocol-list">
+        <article class="protocol-row"><div class="protocol-index">I</div><div><p class="protocol-name">Cross-Source</p><h3>Does evidence transfer across manipulation families?</h3><p>Train on one source and test on all four.</p></div><div class="protocol-shape"><strong>4 × 4</strong><span>transfer matrix</span><p><b>Design</b> Four source families × four train/test directions.</p></div></article>
+        <article class="protocol-row"><div class="protocol-index">II</div><div><p class="protocol-name">Cross-Semantic</p><h3>Does transfer change with the semantic scale of the target?</h3><p>Compare Object, Component, and Background edits.</p></div><div class="protocol-shape"><strong>3 × 3</strong><span>transfer matrix</span><p><b>Design</b> Three semantic groupings within Core.</p></div></article>
+        <article class="protocol-row"><div class="protocol-index">III</div><div><p class="protocol-name">Cross-Operation</p><h3>Does the editing objective change the available evidence?</h3><p>Compare Add, Remove, and Replace operations.</p></div><div class="protocol-shape"><strong>3 × 3</strong><span>transfer matrix</span><p><b>Design</b> Three editing objectives within Core.</p></div></article>
+        <article class="protocol-row"><div class="protocol-index">IV</div><div><p class="protocol-name">Cross-Composition</p><h3>What changes when an edit is refined or multiple edits coexist?</h3><p>Transfer from Core single edits to Fusion and Multi-Source.</p></div><div class="protocol-shape"><strong>0-shot</strong><span>composition transfer</span><p><b>Design</b> Core single edits → Fusion and Multi-Source.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section-shell results-section" id="results">
+      <div class="section-kicker">04 / Results</div>
+      <div class="two-column-heading">
+        <h2>Where current<br>localizers <em>fail.</em></h2>
+        <p class="lead-copy">Results reveal what evidence models miss under source, semantic, operation, and composition shifts.</p>
+      </div>
+      <div class="result-tabs" role="tablist" aria-label="GIFTBench result views">
+        <button class="result-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="result-panel-public" data-result-tab="public"><span>01</span><strong>Public checkpoints</strong><small>Zero-shot transfer</small></button>
+        <button class="result-tab" type="button" role="tab" aria-selected="false" aria-controls="result-panel-p1" data-result-tab="p1"><span>02</span><strong>Protocol I</strong><small>Cross-source</small></button>
+        <button class="result-tab" type="button" role="tab" aria-selected="false" aria-controls="result-panel-p2" data-result-tab="p2"><span>03</span><strong>Protocol II</strong><small>Cross-semantic</small></button>
+        <button class="result-tab" type="button" role="tab" aria-selected="false" aria-controls="result-panel-p3" data-result-tab="p3"><span>04</span><strong>Protocol III</strong><small>Cross-operation</small></button>
+        <button class="result-tab" type="button" role="tab" aria-selected="false" aria-controls="result-panel-p4" data-result-tab="p4"><span>05</span><strong>Protocol IV</strong><small>Composition</small></button>
+      </div>
+      <div class="result-panels">
+        <section class="result-panel is-active" id="result-panel-public" data-result-panel="public" role="tabpanel">
+          <div class="result-panel-heading"><span>Public checkpoints · Other methods → GIFTBench</span><h3>How do existing IFL methods transfer to GIFTBench?</h3><p>Released or unified checkpoints are evaluated directly, without GIFTBench training, adaptation, or support examples.</p></div>
+          <div class="result-stat-grid"><div><strong>.671</strong><span>ForensicsSAM · Splicing</span></div><div><strong>.281</strong><span>ForensicsSAM · Removal</span></div><div><strong>.304</strong><span>ForensicsSAM · AI-Edit</span></div><div><strong>.545</strong><span>ForensicsSAM · Multi-Source</span></div></div>
+          <div class="result-table-block compact-result-block">
+            <div class="result-table-heading"><div><span>Paper Table 9 · Complete checkpoint matrix</span><h3>Other methods evaluated on GIFTBench</h3><p>F1 across four sources and three composition settings.</p></div><a href="results/main_paper/cross_dataset_f1.csv">Extended F1 records ↗</a></div>
+            <div class="result-table-scroll"><table class="result-table public-result-table"><thead><tr><th rowspan="2">Original training<br>protocol</th><th rowspan="2">Other method</th><th colspan="4">Manipulation source</th><th colspan="3">Manipulation complexity</th></tr><tr><th>Splicing</th><th>Copy–Move</th><th>Removal</th><th>AI-Edit</th><th>Single-Operation</th><th>Fusion</th><th>Multi-Source</th></tr></thead><tbody>
+              <tr><td rowspan="6" class="training-group">Protocol-MVSS</td><td>CAT-Net</td><td>.376</td><td>.239</td><td>.128</td><td>.151</td><td>.219</td><td>.165</td><td>.319</td></tr>
+              <tr><td>ObjectFormer</td><td>.170</td><td>.077</td><td>.070</td><td>.168</td><td>.124</td><td>.210</td><td>.174</td></tr>
+              <tr><td>PSCC-Net</td><td>.295</td><td>.161</td><td>.074</td><td>.143</td><td>.166</td><td>.167</td><td>.233</td></tr>
+              <tr><td>MVSS-Net</td><td>.307</td><td>.219</td><td>.105</td><td>.142</td><td>.190</td><td>.144</td><td>.286</td></tr>
+              <tr><td>TruFor</td><td>.591</td><td>.490</td><td>.235</td><td>.199</td><td>.368</td><td>.151</td><td>.450</td></tr>
+              <tr><td>IML-ViT</td><td>.548</td><td>.448</td><td>.191</td><td>.180</td><td>.332</td><td>.196</td><td>.452</td></tr>
+              <tr class="group-start"><td rowspan="11" class="training-group">Protocol-CAT</td><td>MVSS-Net</td><td>.402</td><td>.246</td><td>.134</td><td>.152</td><td>.230</td><td>.176</td><td>.340</td></tr>
+              <tr><td>CAT-Net</td><td>.556</td><td>.392</td><td>.210</td><td>.133</td><td>.312</td><td>.105</td><td>.430</td></tr>
+              <tr><td>ObjectFormer</td><td>.207</td><td>.124</td><td>.051</td><td>.104</td><td>.120</td><td>.112</td><td>.175</td></tr>
+              <tr><td>PSCC-Net</td><td>.394</td><td>.254</td><td>.133</td><td>.156</td><td>.229</td><td>.123</td><td>.332</td></tr>
+              <tr><td>TruFor</td><td>.607</td><td>.479</td><td>.265</td><td>.219</td><td>.382</td><td>.206</td><td>.479</td></tr>
+              <tr><td>IML-ViT</td><td>.622</td><td>.514</td><td>.236</td><td>.194</td><td>.380</td><td>.322</td><td>.534</td></tr>
+              <tr><td>Mesorch</td><td>.620</td><td>.480</td><td>.267</td><td>.229</td><td>.389</td><td>.230</td><td>.483</td></tr>
+              <tr><td>SparseViT</td><td>.640</td><td>.488</td><td>.249</td><td>.232</td><td>.392</td><td>.165</td><td>.506</td></tr>
+              <tr><td>SAFIRE</td><td>.329</td><td>.177</td><td>.125</td><td>.190</td><td>.203</td><td>.248</td><td>.293</td></tr>
+              <tr><td>DetectiveSAM</td><td>.164</td><td>.109</td><td>.084</td><td>.093</td><td>.112</td><td>.188</td><td>.158</td></tr>
+              <tr class="highlight-row"><td>ForensicsSAM</td><td>.671</td><td>.598</td><td>.281</td><td>.304</td><td>.454</td><td>.454</td><td>.545</td></tr>
+              <tr class="group-start"><td class="training-group">MMTD-Set</td><td>FakeShield</td><td>.602</td><td>.219</td><td>.151</td><td>.302</td><td>.330</td><td>.436</td><td>.371</td></tr>
+            </tbody></table></div>
+          </div>
+          <p class="panel-note">Transfer diagnostic, not a controlled leaderboard: checkpoints originate from different training distributions.</p>
+        </section>
+        <section class="result-panel" id="result-panel-p1" data-result-panel="p1" role="tabpanel" hidden>
+          <div class="result-panel-heading"><span>Protocol I · Cross-source</span><h3>Unseen traces are missed rather than over-predicted.</h3><p>Cross-source transfer is directional and dominated by false negatives.</p></div>
+          <div class="diagnostic-card"><div class="diagnostic-copy"><span>Key finding</span><h3>Training creates source-specific sensitivity.</h3><p>False negatives dominate unseen sources: Splicing transfers most broadly, Copy–Move is more conservative, and AI-Edit forms a distinct response profile.</p><a class="panel-link" href="results/main_paper/protocol1_cross_source.csv">Full Protocol I matrix ↗</a></div><div class="diagnostic-images"><img src="assets/protocol1_radar.png" alt="Protocol I cross-source transfer radar plot"><img src="assets/protocol1_error_analysis.png" alt="Protocol I false-negative and recall analysis"></div></div>
+        </section>
+        <section class="result-panel" id="result-panel-p2" data-result-panel="p2" role="tabpanel" hidden>
+          <div class="result-panel-heading"><span>Protocol II · Cross-semantic</span><h3>Semantic scale changes the available evidence.</h3><p>Transfer follows measurable shifts in frequency, boundaries, and manipulated area.</p></div>
+          <div class="diagnostic-card"><div class="diagnostic-copy"><span>Key finding</span><h3>Background edits form a distinct spatial regime.</h3><p>They are broader, smoother, and less sharply bounded than object- and component-level edits.</p><a class="panel-link" href="results/main_paper/protocol2_cross_semantic.csv">Full Protocol II matrix ↗</a></div><div class="diagnostic-images"><img src="assets/protocol2_radar.png" alt="Protocol II cross-semantic transfer radar plot"><img src="assets/protocol2_statistics.png" alt="Protocol II manipulated-region statistics"></div></div>
+        </section>
+        <section class="result-panel" id="result-panel-p3" data-result-panel="p3" role="tabpanel" hidden>
+          <div class="result-panel-heading"><span>Protocol III · Cross-operation</span><h3>The editing objective determines where localization fails.</h3><p>Boundary/core analysis exposes operation-specific spatial errors.</p></div>
+          <div class="diagnostic-card"><div class="diagnostic-copy"><span>Key finding</span><h3>Failure moves between boundary and interior.</h3><p>Add is balanced; Remove loses more core recall; Replace loses more boundary recall.</p><a class="panel-link" href="results/main_paper/protocol3_cross_operation.csv">Full Protocol III matrix ↗</a></div><div class="diagnostic-images"><img src="assets/protocol3_radar.png" alt="Protocol III cross-operation transfer radar plot"><img src="assets/protocol3_spatial_analysis.png" alt="Protocol III boundary and core recall degradation"></div></div>
+        </section>
+        <section class="result-panel" id="result-panel-p4" data-result-panel="p4" role="tabpanel" hidden>
+          <div class="result-panel-heading"><span>Protocol IV · Cross-composition</span><h3>Composition introduces two failure mechanisms.</h3><p>Fusion weakens boundaries; Multi-Source creates competing traces.</p></div>
+          <div class="result-table-block">
+            <div class="result-table-heading"><div><span>Core quantitative result</span><h3>Single-to-composition generalization</h3><p>Every model loses F1 under both composition settings.</p></div><a href="results/main_paper/protocol4_composition.csv">Full F1/IoU data ↗</a></div>
+            <div class="result-table-scroll"><table class="result-table"><thead><tr><th rowspan="2">Model</th><th colspan="3">Fusion · F1</th><th colspan="3">Multi-Source · F1</th></tr><tr><th>Single</th><th>Composed</th><th>Drop ↓</th><th>Single</th><th>Composed</th><th>Drop ↓</th></tr></thead><tbody><tr><td>PSCC-Net</td><td>.611</td><td>.538</td><td>.073</td><td>.577</td><td>.486</td><td>.091</td></tr><tr><td>TruFor</td><td>.884</td><td>.814</td><td>.070</td><td>.817</td><td>.670</td><td>.147</td></tr><tr><td>IML-ViT</td><td>.673</td><td>.657</td><td>.016</td><td>.684</td><td>.606</td><td>.078</td></tr><tr><td>Mesorch</td><td>.794</td><td>.733</td><td>.061</td><td>.740</td><td>.707</td><td>.033</td></tr><tr class="highlight-row"><td>SparseViT</td><td>.908</td><td>.793</td><td>.115</td><td>.845</td><td>.722</td><td>.123</td></tr></tbody></table></div>
+          </div>
+          <div class="composition-evidence"><div><span>Key finding</span><p>Multi-Source redistributes attention; F1 drops by .112, .156, and .316 for k=2, 3, and 4.</p></div><img src="assets/protocol4_attention.png" alt="Attention redistribution under multi-source composition"></div>
+        </section>
+      </div>
+      <div class="results-divider" aria-hidden="true"><span>Benchmark utility</span></div>
+      <section class="external-generalization">
+        <div class="result-panel-heading"><span>External generalization · GIFTBench → unseen datasets</span><h3>GIFTBench training improves external transfer.</h3><p>The same localizers are trained on GIFTBench-Core and evaluated on twelve public datasets (nine IFL + three related); gains are strongest on diverse and generative targets.</p></div>
+        <div class="external-summary-grid"><div><span>PSCC-Net · Avg. All</span><strong>.3638 → .4630</strong><em>+27% vs Protocol-MVSS</em></div><div><span>TruFor · Avg. All</span><strong>.4249 → .5605</strong><em>+32% vs Protocol-MVSS</em></div><div><span>IML-ViT · Avg. All</span><strong>.3882 → .5142</strong><em>+32% vs Protocol-MVSS</em></div><div><span>SparseViT · Avg. Excl. IMD</span><strong>.4867 → .6084</strong><em>+25% vs Protocol-CAT</em></div></div>
+      </section>
+      <details class="auxiliary-results">
+        <summary><span>Complete comparison</span><strong>External transfer table and qualitative examples</strong><em>Open</em></summary>
+        <div class="result-table-block external-table-block">
+        <div class="result-table-heading">
+          <div><span>Paper Table 2 · External transfer</span><h3>Generalization across twelve public datasets (9 IFL + 3 related)</h3></div>
+          <a href="results/main_paper/external_generalization_f1.csv">Machine-readable table ↗</a>
+        </div>
+        <div class="result-table-scroll">
+          <table class="result-table wide-result-table">
+            <thead>
+              <tr><th rowspan="2">Training Protocol</th><th rowspan="2">Model</th><th colspan="9">IFL datasets</th><th colspan="3">Related datasets</th><th colspan="2">Average</th></tr>
+              <tr><th>CASIA v1</th><th>NIST16</th><th>IMD2020</th><th>Coverage</th><th>Columbia</th><th>MISD</th><th>AutoSplice</th><th>CocoGlide</th><th>Br-Gen</th><th>DDL</th><th>T-IC13</th><th>OSTF</th><th>All</th><th>Excl. IMD</th></tr>
+            </thead>
+            <tbody>
+              <tr><td rowspan="3" class="training-group">Protocol-MVSS</td><td>PSCC-Net</td><td>.375</td><td>.184</td><td>.259</td><td>.239</td><td>.605</td><td>.690</td><td>.659</td><td>.285</td><td>.267</td><td>.358</td><td>.254</td><td>.190</td><td>.3638</td><td>—</td></tr>
+              <tr><td>TruFor</td><td>.721</td><td>.321</td><td>.323</td><td>.424</td><td>.865</td><td>.756</td><td>.320</td><td>.204</td><td>.085</td><td>.486</td><td>.364</td><td>.230</td><td>.4249</td><td>—</td></tr>
+              <tr><td>IML-ViT</td><td>.718</td><td>.291</td><td>.322</td><td>.438</td><td>.747</td><td>.710</td><td>.221</td><td>.211</td><td>.079</td><td>.312</td><td>.370</td><td>.239</td><td>.3882</td><td>—</td></tr>
+              <tr class="group-start"><td rowspan="4" class="training-group">Protocol-CAT</td><td>PSCC-Net</td><td>.569</td><td>.344</td><td>—</td><td>.386</td><td>.856</td><td>.763</td><td>.564</td><td>.509</td><td>.133</td><td>.348</td><td>.173</td><td>.240</td><td>—</td><td>.4441</td></tr>
+              <tr><td>TruFor</td><td>.821</td><td>.301</td><td>—</td><td>.483</td><td>.876</td><td>.772</td><td>.327</td><td>.283</td><td>.078</td><td>.596</td><td>.259</td><td>.218</td><td>—</td><td>.4558</td></tr>
+              <tr><td>IML-ViT</td><td>.801</td><td>.488</td><td>—</td><td>.659</td><td>.945</td><td>.710</td><td>.252</td><td>.315</td><td>.096</td><td>.475</td><td>.415</td><td>.286</td><td>—</td><td>.4947</td></tr>
+              <tr><td>SparseViT</td><td>.820</td><td>.324</td><td>—</td><td>.543</td><td>.957</td><td>.767</td><td>.385</td><td>.387</td><td>.096</td><td>.570</td><td>.291</td><td>.214</td><td>—</td><td>.4867</td></tr>
+              <tr class="group-start giftbench-row"><td rowspan="4" class="training-group">GIFTBench</td><td>PSCC-Net</td><td>.320</td><td>.189</td><td>.271</td><td>.339</td><td>.649</td><td>.641</td><td>.856</td><td>.567</td><td>.563</td><td>.415</td><td>.461</td><td>.285</td><td>.4630 <small class="gain">+27%</small></td><td>.4805 <small class="gain">+8%</small></td></tr>
+              <tr class="giftbench-row"><td>TruFor</td><td>.642</td><td>.164</td><td>.490</td><td>.344</td><td>.801</td><td>.763</td><td>.917</td><td>.603</td><td>.574</td><td>.533</td><td>.527</td><td>.368</td><td>.5605 <small class="gain">+32%</small></td><td>.5669 <small class="gain">+24%</small></td></tr>
+              <tr class="giftbench-row"><td>IML-ViT</td><td>.628</td><td>.251</td><td>.552</td><td>.241</td><td>.742</td><td>.749</td><td>.868</td><td>.306</td><td>.568</td><td>.468</td><td>.481</td><td>.316</td><td>.5142 <small class="gain">+32%</small></td><td>.5107 <small class="gain">+3%</small></td></tr>
+              <tr class="giftbench-row"><td>SparseViT</td><td>.633</td><td>.200</td><td>.543</td><td>.430</td><td>.813</td><td>.763</td><td>.923</td><td>.698</td><td>.643</td><td>.710</td><td>.521</td><td>.358</td><td><strong>.6029</strong></td><td><strong>.6084</strong> <small class="gain">+25%</small></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Pixel-level F1. “Excl. IMD” omits IMD2020 so that protocols without an IMD2020 result remain comparable. Dashes indicate values not reported in the source table.</p>
+        </div>
+        <div class="result-gallery">
+          <figure class="figure-frame result-figure dark-frame"><img src="assets/cross_dataset_comparison_GIFTBench_labeled.png" alt="Cross-dataset qualitative comparison of localization masks with dataset row labels"><figcaption><span>External transfer</span> Qualitative predictions from models trained under Protocol-MVSS, Protocol-CAT, and GIFTBench protocols.</figcaption></figure>
+        </div>
+      </details>
+    </section>
+
+  </main>
+
+    <section class="section-shell" id="citation" style="padding-block:56px 0">
+    <p class="section-kicker">Citation</p>
+    <h2 style="margin:8px 0 18px">Cite GIFTBench</h2>
+    <pre style="white-space:pre-wrap;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:18px;font:11px/1.7 var(--mono);overflow:auto">@misc{dou2026giftbench,
+  title  = {GIFTBench: From Multi-Axis Generalization Diagnosis to Model Design for Image Forgery Localization},
+  author = {Dou, Baoke and Wang, Ziye and Wang, Hao and Chen, Huafeng and Cai, Guoqing and Tan, Wende and Si, Chenyang and Guo, Liucheng and Lyu, Yueming},
+  year   = {2026},
+  note   = {arXiv preprint}
+}</pre>
+    <!-- TODO: add eprint / arXiv ID after the arXiv v2 update -->
+  </section>
+
+<footer class="site-footer"><div class="footer-shell"><a class="brand" href="#top"><span class="brand-mark">G</span><span>GIFTBench</span></a><p>A controlled benchmark for generalization in image forgery localization.</p><div class="footer-links"><a href="docs/responsible_use.md">Responsible use</a><a href="#top">Back to top ↑</a></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

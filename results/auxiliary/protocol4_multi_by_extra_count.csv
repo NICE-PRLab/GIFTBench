@@ -1,0 +1,4 @@
+grouping,group,n,single_f1,multi_f1,delta_f1,delta_iou,delta_conf,fp_at_ignore,fp_out_percent
+by_extra_count,1,1662,0.8482,0.7364,-0.1119,-0.1155,-0.1053,0.7372,-12.8415
+by_extra_count,2,492,0.8366,0.6809,-0.1556,-0.1652,-0.1254,0.7761,-9.7471
+by_extra_count,3,20,0.8003,0.4847,-0.3156,-0.2798,-0.274,0.5681,-21.5994

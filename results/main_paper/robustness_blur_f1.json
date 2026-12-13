@@ -1,0 +1,428 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "source": "paper/supplementary.tex:tab:sup-blur",
+  "note": "Complete Gaussian-blur robustness table from the supplementary material.",
+  "record_count": 60,
+  "records": [
+    {
+      "complexity": "single",
+      "condition": "blur_sigma3",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5834
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma5",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5495
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma9",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.4614
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma15",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.3398
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma3",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.7582
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma5",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.726
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma9",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.6259
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma15",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.3633
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma3",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.5367
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma5",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4542
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma9",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3248
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma15",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.2408
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma3",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.8472
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma5",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.8302
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma9",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.7674
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma15",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.5762
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma3",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.8274
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma5",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.8061
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma9",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7314
+    },
+    {
+      "complexity": "single",
+      "condition": "blur_sigma15",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.5647
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma3",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.7694
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma5",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.741
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma9",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.6547
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma15",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5083
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma3",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.7333
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma5",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.7103
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma9",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.6112
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma15",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.4756
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma3",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4881
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma5",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4448
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma9",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3747
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma15",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3103
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma3",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.7743
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma5",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.7602
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma9",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.7012
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma15",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.5829
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma3",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.8153
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma5",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.797
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma9",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7363
+    },
+    {
+      "complexity": "fusion",
+      "condition": "blur_sigma15",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.6197
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma3",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.6148
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma5",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5868
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma9",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5184
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma15",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.404
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma3",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.8121
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma5",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.7874
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma9",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.6974
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma15",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.4527
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma3",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.5956
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma5",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.5291
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma9",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4163
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma15",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3186
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma3",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.8313
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma5",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.8157
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma9",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.7618
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma15",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.5956
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma3",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.815
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma5",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7963
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma9",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7374
+    },
+    {
+      "complexity": "multi",
+      "condition": "blur_sigma15",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.5916
+    }
+  ]
+}

@@ -1,0 +1,953 @@
+{
+  "schema_version": "giftbench.results.v1",
+  "source": "paper/supplementary.tex:tab:sup-robustness-jpeg",
+  "note": "Complete JPEG/resize/double-JPEG robustness table from the supplementary material.",
+  "record_count": 135,
+  "records": [
+    {
+      "complexity": "single",
+      "condition": "jpeg_q95",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5858
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q85",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.4685
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q75",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5756
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q65",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.3979
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q50",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.6241
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q30",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.4447
+    },
+    {
+      "complexity": "single",
+      "condition": "resize_1280",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.481
+    },
+    {
+      "complexity": "single",
+      "condition": "resize_720",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.4645
+    },
+    {
+      "complexity": "single",
+      "condition": "double_jpeg_q75_q75",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5748
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q95",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.7175
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q85",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.3984
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q75",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.2681
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q65",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.2675
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q50",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.2192
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q30",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.0901
+    },
+    {
+      "complexity": "single",
+      "condition": "resize_1280",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.373
+    },
+    {
+      "complexity": "single",
+      "condition": "resize_720",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.1392
+    },
+    {
+      "complexity": "single",
+      "condition": "double_jpeg_q75_q75",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.2678
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q95",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.5941
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q85",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4933
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q75",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3584
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q65",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3571
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q50",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3273
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q30",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.1665
+    },
+    {
+      "complexity": "single",
+      "condition": "resize_1280",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4826
+    },
+    {
+      "complexity": "single",
+      "condition": "resize_720",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3188
+    },
+    {
+      "complexity": "single",
+      "condition": "double_jpeg_q75_q75",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3576
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q95",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.8533
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q85",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.7668
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q75",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.641
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q65",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.6939
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q50",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.6813
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q30",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.4518
+    },
+    {
+      "complexity": "single",
+      "condition": "resize_1280",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.7591
+    },
+    {
+      "complexity": "single",
+      "condition": "resize_720",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.5517
+    },
+    {
+      "complexity": "single",
+      "condition": "double_jpeg_q75_q75",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.64
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q95",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.8427
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q85",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.787
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q75",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.6839
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q65",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7283
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q50",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7118
+    },
+    {
+      "complexity": "single",
+      "condition": "jpeg_q30",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.5209
+    },
+    {
+      "complexity": "single",
+      "condition": "resize_1280",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.765
+    },
+    {
+      "complexity": "single",
+      "condition": "resize_720",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.5946
+    },
+    {
+      "complexity": "single",
+      "condition": "double_jpeg_q75_q75",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.6825
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q95",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.7746
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q85",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.6773
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q75",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.551
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q65",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.6509
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q50",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5967
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q30",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.3563
+    },
+    {
+      "complexity": "fusion",
+      "condition": "resize_1280",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5795
+    },
+    {
+      "complexity": "fusion",
+      "condition": "resize_720",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.3192
+    },
+    {
+      "complexity": "fusion",
+      "condition": "double_jpeg_q75_q75",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5481
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q95",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.6673
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q85",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.308
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q75",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.2008
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q65",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.2214
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q50",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.1913
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q30",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.0683
+    },
+    {
+      "complexity": "fusion",
+      "condition": "resize_1280",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.2538
+    },
+    {
+      "complexity": "fusion",
+      "condition": "resize_720",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.0671
+    },
+    {
+      "complexity": "fusion",
+      "condition": "double_jpeg_q75_q75",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.2004
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q95",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.524
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q85",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4887
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q75",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4128
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q65",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4444
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q50",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4079
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q30",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.2186
+    },
+    {
+      "complexity": "fusion",
+      "condition": "resize_1280",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4226
+    },
+    {
+      "complexity": "fusion",
+      "condition": "resize_720",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.215
+    },
+    {
+      "complexity": "fusion",
+      "condition": "double_jpeg_q75_q75",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4125
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q95",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.7737
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q85",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.6564
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q75",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.6133
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q65",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.725
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q50",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.6867
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q30",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.3544
+    },
+    {
+      "complexity": "fusion",
+      "condition": "resize_1280",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.5546
+    },
+    {
+      "complexity": "fusion",
+      "condition": "resize_720",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.3047
+    },
+    {
+      "complexity": "fusion",
+      "condition": "double_jpeg_q75_q75",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.6115
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q95",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.826
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q85",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7063
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q75",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.6258
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q65",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7313
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q50",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7168
+    },
+    {
+      "complexity": "fusion",
+      "condition": "jpeg_q30",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.4552
+    },
+    {
+      "complexity": "fusion",
+      "condition": "resize_1280",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.5693
+    },
+    {
+      "complexity": "fusion",
+      "condition": "resize_720",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.3699
+    },
+    {
+      "complexity": "fusion",
+      "condition": "double_jpeg_q75_q75",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.6253
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q95",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.6099
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q85",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.4996
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q75",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.6252
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q65",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.4253
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q50",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.6603
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q30",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.4864
+    },
+    {
+      "complexity": "multi",
+      "condition": "resize_1280",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.5209
+    },
+    {
+      "complexity": "multi",
+      "condition": "resize_720",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.4449
+    },
+    {
+      "complexity": "multi",
+      "condition": "double_jpeg_q75_q75",
+      "model": "IML-ViT",
+      "metric": "f1",
+      "value": 0.6244
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q95",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.7786
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q85",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.4589
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q75",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.3155
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q65",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.3133
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q50",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.261
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q30",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.1166
+    },
+    {
+      "complexity": "multi",
+      "condition": "resize_1280",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.4327
+    },
+    {
+      "complexity": "multi",
+      "condition": "resize_720",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.1654
+    },
+    {
+      "complexity": "multi",
+      "condition": "double_jpeg_q75_q75",
+      "model": "Mesorch",
+      "metric": "f1",
+      "value": 0.3151
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q95",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.6477
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q85",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.5539
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q75",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4263
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q65",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4287
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q50",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3978
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q30",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.2157
+    },
+    {
+      "complexity": "multi",
+      "condition": "resize_1280",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.5411
+    },
+    {
+      "complexity": "multi",
+      "condition": "resize_720",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.3682
+    },
+    {
+      "complexity": "multi",
+      "condition": "double_jpeg_q75_q75",
+      "model": "PSCC-Net",
+      "metric": "f1",
+      "value": 0.4256
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q95",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.8405
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q85",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.7392
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q75",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.624
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q65",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.674
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q50",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.6566
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q30",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.4556
+    },
+    {
+      "complexity": "multi",
+      "condition": "resize_1280",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.7393
+    },
+    {
+      "complexity": "multi",
+      "condition": "resize_720",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.5382
+    },
+    {
+      "complexity": "multi",
+      "condition": "double_jpeg_q75_q75",
+      "model": "SparseViT",
+      "metric": "f1",
+      "value": 0.6204
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q95",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.8331
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q85",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7522
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q75",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.6581
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q65",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.6946
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q50",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.6831
+    },
+    {
+      "complexity": "multi",
+      "condition": "jpeg_q30",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.5109
+    },
+    {
+      "complexity": "multi",
+      "condition": "resize_1280",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.7315
+    },
+    {
+      "complexity": "multi",
+      "condition": "resize_720",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.5834
+    },
+    {
+      "complexity": "multi",
+      "condition": "double_jpeg_q75_q75",
+      "model": "TruFor",
+      "metric": "f1",
+      "value": 0.6538
+    }
+  ]
+}
