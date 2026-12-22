@@ -54,7 +54,7 @@ class ImageMaskDataset(Dataset):
         return path
 
     def _load_image(self, image: Image.Image) -> Tensor:
-        image = image.resize((self.image_size, self.image_size), Image.Resampling.BILINEAR)
+        image = image.resize((self.image_size, self.image_size), Image.Resampling.BICUBIC)
         array = np.asarray(image, dtype=np.float32) / 255.0
         tensor = torch.from_numpy(array).permute(2, 0, 1)
         return (tensor - self.mean) / self.std
@@ -63,8 +63,8 @@ class ImageMaskDataset(Dataset):
         if mask is None:
             return None
         mask = mask.resize((self.image_size, self.image_size), Image.Resampling.NEAREST)
-        array = np.asarray(mask, dtype=np.float32) / 255.0
-        return torch.from_numpy((array > 0.5).astype(np.float32)).unsqueeze(0)
+        array = np.asarray(mask, dtype=np.uint8)
+        return torch.from_numpy((array > 128).astype(np.float32)).unsqueeze(0)
 
     def __getitem__(self, index: int) -> Dict[str, object]:
         record = self.records[index]

@@ -103,13 +103,84 @@ See [`docs/method.md`](docs/method.md) and
 [`docs/reproducibility.md`](docs/reproducibility.md) for the architecture and
 the reproducibility checklist.
 
-## Evaluation
+## Testing / evaluation
 
-For nine-domain OOD evaluation, pass a JSON object mapping each domain name to
-its manifest to `scripts/evaluate_ood.py`. The output is one metric object per
-domain; no domain is silently folded into an average.
+### 1. Prepare DINOv2 and the released weights
 
-Evaluation defaults to EMA weights and strict checkpoint loading. Use
-`--weights live` only when the live decoder is explicitly required. The
-reported F1/IoU/AUC values are per-image metrics macro-averaged over manipulated
-images; pristine images are reported separately as `real_pred_area`.
+Clone a local DINOv2 hub and point `backbone.hub_path` at it:
+
+```bash
+git clone https://github.com/facebookresearch/dinov2
+```
+
+Download the released ForenScope weights (see the model repository) and set:
+
+- encoder (`best_cls.pth` for GIFTBench, `final_cls.pth` for Protocol-MVSS)
+  -> `backbone.checkpoint`
+- decoder (`best.pth` for GIFTBench, `best_val.pth` for Protocol-MVSS)
+  -> `--checkpoint`
+
+### 2. Build a manifest
+
+Each line of a `.jsonl` manifest describes one image:
+
+```json
+{"image": "/abs/path/img.png", "mask": "/abs/path/mask.png", "label": 1, "split": "test", "domain": "COVERAGE"}
+```
+
+`mask` may be `null` for pristine images. `--manifests` takes a JSON object
+mapping dataset names to manifest paths:
+
+```json
+{"COVERAGE": "/path/to/COVERAGE.jsonl", "casia_v1": "/path/to/casia_v1.jsonl"}
+```
+
+### 3. Localization evaluation
+
+```bash
+cd forenscope
+python -m pip install -e .
+python scripts/evaluate_ood.py \
+  --config configs/forenscope_static.yaml \
+  --manifests manifests.json \
+  --checkpoint /path/to/decoder.pth \
+  --strategy full --weights ema --device cuda \
+  --output results.json
+```
+
+- GIFTBench-trained ForenScope: `--weights ema`; expected Avg. F1 `0.6712` /
+  IoU `0.5767` on the nine external IFL datasets (direct output).
+- Protocol-MVSS ForenScope: use the CASIAv2-adapted encoder and
+  `--weights live`; expected Avg. F1 `0.4782` / IoU `0.3822`.
+- `--policy direct` is the default; `--policy prototype_correction` is optional.
+
+Images are resized to 1036x1036 with bicubic interpolation and masks with
+nearest-neighbour; the localization threshold is 0.5. F1/IoU/AUC are computed
+per manipulated image and macro-averaged; pristine images are reported
+separately as `real_pred_area`.
+
+### 4. Image-level classification evaluation
+
+The classification branch is the frozen `CLSHead` stored in the encoder
+checkpoint (`cls_head`). Evaluate it with the same manifests:
+
+```bash
+python scripts/evaluate_classification.py \
+  --config configs/forenscope_static.yaml \
+  --manifests manifests.json \
+  --checkpoint /path/to/encoder_checkpoint.pth \
+  --device cuda \
+  --output classification.json
+```
+
+The output contains per-dataset accuracy/AUC/F1 and an average over datasets
+that contain both real and manipulated images:
+
+- GIFTBench-trained ForenScope: Avg. AUC `0.935` / F1 `0.871` (8 datasets).
+- Protocol-MVSS ForenScope: Avg. AUC `0.727` / F1 `0.655` (8 datasets).
+
+### 5. Notes and tests
+
+- `batch_size: 8` at 1036x1036 needs about 27 GB of GPU memory without
+  xFormers; use 4 or 2 on smaller GPUs.
+- Unit tests: `python -m pytest -q` (CPU only).

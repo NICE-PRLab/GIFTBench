@@ -93,3 +93,18 @@ def load_checkpoint(
         if ema is not None and "ema" in state:
             ema.load_state_dict(state["ema"])
     return state if isinstance(state, dict) else {"model": state}
+
+
+def load_cls_head(path: str | Path, model: nn.Module, strict: bool = True) -> Dict[str, Any]:
+    """Load the image-level CLS head from an encoder-adaptation checkpoint."""
+    state = torch.load(path, map_location="cpu", weights_only=False)
+    payload = state
+    if isinstance(state, dict):
+        for key in ("cls_head", "state_dict", "model"):
+            if key in state and isinstance(state[key], dict):
+                payload = state[key]
+                break
+    if not isinstance(payload, dict):
+        raise TypeError("classification checkpoint must contain a state dict")
+    _unwrap(model).load_state_dict(payload, strict=strict)
+    return state if isinstance(state, dict) else {"model": state}
