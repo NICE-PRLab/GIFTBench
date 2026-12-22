@@ -3,7 +3,7 @@ seed: 42
 backbone:
   hub_path: /path/to/dinov2
   model_name: dinov2_vitl14_reg
-  checkpoint: /path/to/forenscope_encoder.pth
+  checkpoint: weights/forenscope_encoder.pth
   hidden_dim: 1024
   target_layers: [8, 11, 14, 17]
   register_tokens: 4

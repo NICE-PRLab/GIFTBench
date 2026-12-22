@@ -21,6 +21,7 @@ dist/
 *.ckpt
 *.pth
 *.pt
+!forenscope/weights/*.pth
 
 # Editor and operating-system files
 .idea/

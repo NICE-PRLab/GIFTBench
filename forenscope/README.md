@@ -124,17 +124,15 @@ Set `backbone.hub_path` in `configs/forenscope_static.yaml` to the cloned
 
 ### 3. Weights
 
-Download the released ForenScope weights:
+The released weights are included in this repository:
 
-- `forenscope_encoder.pth` -- encoder and image-level classification head
-- `forenscope_decoder.pth` -- localization decoder
-
-<!-- TODO: add the download link for the released weights. -->
+- `weights/forenscope_encoder.pth` -- encoder and image-level classification head
+- `weights/forenscope_decoder.pth` -- localization decoder
 
 Set:
 
-- `backbone.checkpoint: /path/to/forenscope_encoder.pth` in the config
-- `--checkpoint /path/to/forenscope_decoder.pth` on the command line
+- `backbone.checkpoint: weights/forenscope_encoder.pth` in the config
+- `--checkpoint weights/forenscope_decoder.pth` on the command line
 
 ### 4. Manifest
 
@@ -157,7 +155,7 @@ dataset names to manifest paths:
 python scripts/evaluate_ood.py \
   --config configs/forenscope_static.yaml \
   --manifests manifests.json \
-  --checkpoint /path/to/forenscope_decoder.pth \
+  --checkpoint weights/forenscope_decoder.pth \
   --device cuda \
   --output results.json
 ```
@@ -170,7 +168,7 @@ Expected on the nine external IFL datasets: **Avg. F1 0.6712 / IoU 0.5767**.
 python scripts/evaluate_ood.py \
   --config configs/forenscope_static.yaml \
   --manifests manifests.json \
-  --checkpoint /path/to/forenscope_decoder.pth \
+  --checkpoint weights/forenscope_decoder.pth \
   --policy prototype_trim \
   --device cuda \
   --output results_proto.json
@@ -184,7 +182,7 @@ Expected: **Avg. F1 0.6855 / IoU 0.592**.
 python scripts/evaluate_classification.py \
   --config configs/forenscope_static.yaml \
   --manifests manifests.json \
-  --checkpoint /path/to/forenscope_encoder.pth \
+  --checkpoint weights/forenscope_encoder.pth \
   --device cuda \
   --output classification.json
 ```

@@ -16,3 +16,4 @@ cache/
 *.pth
 *.ckpt
 *.safetensors
+!weights/*.pth
