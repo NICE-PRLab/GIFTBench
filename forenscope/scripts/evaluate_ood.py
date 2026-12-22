@@ -22,6 +22,14 @@ def _policy(args):
         return build_inference_policy("direct")
     if args.policy == "auxiliary_blend":
         return build_inference_policy("auxiliary_blend", scale=args.policy_scale, alpha=args.policy_alpha)
+    if args.policy == "prototype_trim":
+        return build_inference_policy(
+            "prototype_trim",
+            alpha=args.trim_alpha,
+            q_positive=args.trim_q_positive,
+            q_negative=args.trim_q_negative,
+            feature_scale=args.policy_scale,
+        )
     if not args.prototype_bank:
         raise ValueError("--prototype-bank is required for prototype_correction")
     payload = torch.load(args.prototype_bank, map_location="cpu", weights_only=False)
@@ -41,10 +49,13 @@ def main(argv=None) -> int:
     parser.add_argument("--weights", choices=("live", "ema"), default="ema")
     parser.add_argument("--device", default="cuda")
     parser.add_argument("--output", default=None)
-    parser.add_argument("--policy", choices=("direct", "prototype_correction", "auxiliary_blend"), default="direct")
+    parser.add_argument("--policy", choices=("direct", "prototype_correction", "prototype_trim", "auxiliary_blend"), default="direct")
     parser.add_argument("--prototype-bank", default=None)
     parser.add_argument("--policy-alpha", type=float, default=0.1)
     parser.add_argument("--policy-scale", type=int, default=37)
+    parser.add_argument("--trim-alpha", type=float, default=8.0)
+    parser.add_argument("--trim-q-positive", type=float, default=0.7)
+    parser.add_argument("--trim-q-negative", type=float, default=0.3)
     args = parser.parse_args(argv)
     config = ExperimentConfig.from_yaml(args.config)
     device = args.device if args.device != "cuda" or torch.cuda.is_available() else "cpu"

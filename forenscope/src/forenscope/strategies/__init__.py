@@ -5,6 +5,7 @@ from .inference import (
     InferencePolicy,
     PrototypeBank,
     PrototypeCorrectionPolicy,
+    TrimPrototypePolicy,
     build_inference_policy,
 )
 from .registry import REGISTRY, StrategyRegistry, StrategySpec
@@ -15,6 +16,7 @@ __all__ = [
     "InferencePolicy",
     "PrototypeBank",
     "PrototypeCorrectionPolicy",
+    "TrimPrototypePolicy",
     "REGISTRY",
     "StrategyRegistry",
     "StrategySpec",

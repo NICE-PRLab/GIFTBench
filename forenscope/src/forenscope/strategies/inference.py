@@ -85,6 +85,50 @@ class PrototypeCorrectionPolicy:
 
 
 @dataclass
+class TrimPrototypePolicy:
+    """Per-image 70/30 trimmed prototype correction (ForenScope + Proto.)."""
+
+    alpha: float = 8.0
+    q_positive: float = 0.7
+    q_negative: float = 0.3
+    feature_scale: int = 37
+    name: str = "prototype_trim"
+
+    def __call__(
+        self,
+        logits: Tensor,
+        cls_token: Optional[Tensor] = None,
+        features: Optional[Mapping[int, Tensor]] = None,
+        aux: Optional[Mapping[int, Tensor]] = None,
+    ) -> Tensor:
+        if features is None or self.feature_scale not in features:
+            raise ValueError(f"TrimPrototypePolicy requires the H{self.feature_scale} feature")
+        feature = features[self.feature_scale].float()
+        batch, _, height, width = feature.shape
+        normalized = F.normalize(feature, p=2, dim=1)
+        tokens = normalized.flatten(2).transpose(1, 2)
+        assignment = F.interpolate(
+            logits.float(), size=(height, width), mode="bilinear", align_corners=False
+        )
+        q = torch.sigmoid(assignment).flatten(1)
+        w_pos = F.relu(q - self.q_positive)
+        w_neg = F.relu(self.q_negative - q)
+        fallback_pos = w_pos.sum(dim=1) <= 1e-6
+        fallback_neg = w_neg.sum(dim=1) <= 1e-6
+        w_pos = torch.where(fallback_pos[:, None], q, w_pos)
+        w_neg = torch.where(fallback_neg[:, None], 1.0 - q, w_neg)
+        positive = F.normalize((tokens * w_pos.unsqueeze(-1)).sum(dim=1), p=2, dim=1).unsqueeze(-1)
+        negative = F.normalize((tokens * w_neg.unsqueeze(-1)).sum(dim=1), p=2, dim=1).unsqueeze(-1)
+        positive_sim = (tokens @ positive).squeeze(-1)
+        negative_sim = (tokens @ negative).squeeze(-1)
+        margin = (positive_sim - negative_sim).reshape(batch, 1, height, width)
+        margin = F.interpolate(
+            margin, size=logits.shape[-2:], mode="bilinear", align_corners=False
+        )
+        return logits + float(self.alpha) * margin
+
+
+@dataclass
 class AuxiliaryBlendPolicy:
     """Blend final logits with one exposed auxiliary head at inference time."""
 
@@ -112,6 +156,8 @@ def build_inference_policy(name: str = "direct", **kwargs) -> InferencePolicy:
         return DirectPolicy()
     if key in {"aux", "auxiliary_blend"}:
         return AuxiliaryBlendPolicy(**kwargs)
+    if key in {"prototype_trim", "trim_prototype"}:
+        return TrimPrototypePolicy(**kwargs)
     if key in {"prototype", "prototype_correction"}:
         return PrototypeCorrectionPolicy(**kwargs)
     raise ValueError(f"unknown inference policy: {name}")

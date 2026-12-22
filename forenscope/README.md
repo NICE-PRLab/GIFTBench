@@ -105,82 +105,101 @@ the reproducibility checklist.
 
 ## Testing / evaluation
 
-### 1. Prepare DINOv2 and the released weights
+### 1. Install
 
-Clone a local DINOv2 hub and point `backbone.hub_path` at it:
+```bash
+git clone https://github.com/NICE-PRLab/GIFTBench.git
+cd GIFTBench/forenscope
+python -m pip install -e .
+```
+
+### 2. DINOv2
 
 ```bash
 git clone https://github.com/facebookresearch/dinov2
 ```
 
-Download the released ForenScope weights (see the model repository) and set:
+Set `backbone.hub_path` in `configs/forenscope_static.yaml` to the cloned
+`dinov2` directory.
 
-- encoder (`best_cls.pth` for GIFTBench, `final_cls.pth` for Protocol-MVSS)
-  -> `backbone.checkpoint`
-- decoder (`best.pth` for GIFTBench, `best_val.pth` for Protocol-MVSS)
-  -> `--checkpoint`
+### 3. Weights
 
-### 2. Build a manifest
+Download the released ForenScope weights:
 
-Each line of a `.jsonl` manifest describes one image:
+- `forenscope_encoder.pth` -- encoder and image-level classification head
+- `forenscope_decoder.pth` -- localization decoder
+
+<!-- TODO: add the download link for the released weights. -->
+
+Set:
+
+- `backbone.checkpoint: /path/to/forenscope_encoder.pth` in the config
+- `--checkpoint /path/to/forenscope_decoder.pth` on the command line
+
+### 4. Manifest
+
+Each `.jsonl` line describes one image:
 
 ```json
 {"image": "/abs/path/img.png", "mask": "/abs/path/mask.png", "label": 1, "split": "test", "domain": "COVERAGE"}
 ```
 
-`mask` may be `null` for pristine images. `--manifests` takes a JSON object
-mapping dataset names to manifest paths:
+Use `mask: null` for pristine images. `--manifests` takes a JSON object mapping
+dataset names to manifest paths:
 
 ```json
 {"COVERAGE": "/path/to/COVERAGE.jsonl", "casia_v1": "/path/to/casia_v1.jsonl"}
 ```
 
-### 3. Localization evaluation
+### 5. Run localization test
 
 ```bash
-cd forenscope
-python -m pip install -e .
 python scripts/evaluate_ood.py \
   --config configs/forenscope_static.yaml \
   --manifests manifests.json \
-  --checkpoint /path/to/decoder.pth \
-  --strategy full --weights ema --device cuda \
+  --checkpoint /path/to/forenscope_decoder.pth \
+  --device cuda \
   --output results.json
 ```
 
-- GIFTBench-trained ForenScope: `--weights ema`; expected Avg. F1 `0.6712` /
-  IoU `0.5767` on the nine external IFL datasets (direct output).
-- Protocol-MVSS ForenScope: use the CASIAv2-adapted encoder and
-  `--weights live`; expected Avg. F1 `0.4782` / IoU `0.3822`.
-- `--policy direct` is the default; `--policy prototype_correction` is optional.
+Expected on the nine external IFL datasets: **Avg. F1 0.6712 / IoU 0.5767**.
 
-Images are resized to 1036x1036 with bicubic interpolation and masks with
-nearest-neighbour; the localization threshold is 0.5. F1/IoU/AUC are computed
-per manipulated image and macro-averaged; pristine images are reported
-separately as `real_pred_area`.
+### 6. Run ForenScope + Proto test
 
-### 4. Image-level classification evaluation
+```bash
+python scripts/evaluate_ood.py \
+  --config configs/forenscope_static.yaml \
+  --manifests manifests.json \
+  --checkpoint /path/to/forenscope_decoder.pth \
+  --policy prototype_trim \
+  --device cuda \
+  --output results_proto.json
+```
 
-The classification branch is the frozen `CLSHead` stored in the encoder
-checkpoint (`cls_head`). Evaluate it with the same manifests:
+Expected: **Avg. F1 0.6855 / IoU 0.592**.
+
+### 7. Run image-level classification test
 
 ```bash
 python scripts/evaluate_classification.py \
   --config configs/forenscope_static.yaml \
   --manifests manifests.json \
-  --checkpoint /path/to/encoder_checkpoint.pth \
+  --checkpoint /path/to/forenscope_encoder.pth \
   --device cuda \
   --output classification.json
 ```
 
-The output contains per-dataset accuracy/AUC/F1 and an average over datasets
-that contain both real and manipulated images:
+Expected on the eight datasets containing both real and manipulated images:
+**Avg. AUC 0.935 / F1 0.871**.
 
-- GIFTBench-trained ForenScope: Avg. AUC `0.935` / F1 `0.871` (8 datasets).
-- Protocol-MVSS ForenScope: Avg. AUC `0.727` / F1 `0.655` (8 datasets).
+### Notes
 
-### 5. Notes and tests
-
-- `batch_size: 8` at 1036x1036 needs about 27 GB of GPU memory without
-  xFormers; use 4 or 2 on smaller GPUs.
+- Images are resized to 1036x1036 with bicubic interpolation; masks use
+  nearest-neighbour; threshold is 0.5.
+- Localization metrics are computed per manipulated image and macro-averaged;
+  pristine images are reported separately as `real_pred_area`.
+- `data.batch_size: 8` needs about 27 GB of GPU memory without xFormers; set
+  `data.batch_size` to 4 or 2 in the config on smaller GPUs.
+- Evaluation images and masks are distributed separately; this repository
+  contains the code and weights.
 - Unit tests: `python -m pytest -q` (CPU only).
